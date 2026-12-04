@@ -14,13 +14,12 @@ Start from the topic guide: [Arduino for beginners in India: which board, what t
 | --- | --- | --- | --- |
 | [Upload your first sketch to an Uno R3 compatible board: CH340 driver, port and Blink](blink-the-uno-r3-led/) | How-to | Beginner | `blink.ino` |
 | [Turn a 28BYJ-48 stepper motor with the ULN2003 board](28byj-48-stepper-with-uno/) | How-to | Intermediate | `stepper-half-step.ino` |
-| [Measure distance with an HC-SR04 and an Uno R3](hc-sr04-distance-with-uno/) | How-to | Beginner | `distance.ino` |
+| [Measure distance with an HC-SR04 and an Uno R3](hc-sr04-distance-with-uno/) | How-to | Beginner | `distance.ino`, `distance-oled.ino`, `parking-alarm.ino` |
 | [Detect movement with an HC-SR501 PIR sensor](hc-sr501-motion-alarm-with-uno/) | How-to | Beginner | `motion.ino` |
 | [IR sensor with Arduino: wire an HW-201 module to an Uno R3 and read it](ir-sensor-with-arduino/) | How-to | Beginner | `ir-sensor.ino` |
 | [Switch a low-voltage load with a relay module](relay-module-switching-with-uno/) | How-to | Intermediate | `relay-toggle.ino` |
 | [Sweep an SG90 servo with an Uno R3](sg90-servo-sweep-with-uno/) | How-to | Beginner | `sweep.ino`, `set-angle.ino` |
 | [Log temperature with a DS18B20 probe](ds18b20-temperature-logging-with-uno/) | Project | Beginner | `temperature-log.ino` |
-| [Show the HC-SR04 distance on an OLED display](hc-sr04-distance-on-oled/) | Project | Intermediate | `distance-oled.ino` |
 
 ## ESP32
 
@@ -56,6 +55,6 @@ MIT, see [LICENSE](LICENSE). Two sketches are based on Arduino examples that the
 
 - [blink-the-uno-r3-led/NOTICE.md](blink-the-uno-r3-led/NOTICE.md)
 - [sg90-servo-sweep-with-uno/NOTICE.md](sg90-servo-sweep-with-uno/NOTICE.md)
-- [hc-sr04-distance-on-oled/NOTICE.md](hc-sr04-distance-on-oled/NOTICE.md)
+- [hc-sr04-distance-with-uno/NOTICE.md](hc-sr04-distance-with-uno/NOTICE.md)
 
 The libraries the sketches use are not included; install them from the Arduino IDE under their own licences.
